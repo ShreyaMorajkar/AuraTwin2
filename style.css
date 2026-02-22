@@ -1,0 +1,66 @@
+/* MAIN SKY TO OCEAN BACKGROUND */
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(
+        180deg,
+        #4fa3d1 0%,
+        #1e5f8a 40%,
+        #0f3057 70%,
+        #071a2d 100%
+    );
+}
+
+/* HERO SECTION */
+.hero {
+    height: 80vh;
+    background-image: url("assets/iceberg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dark overlay for readability */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,0.2) 0%,
+        rgba(0,0,0,0.6) 100%
+    );
+    border-radius: 20px;
+}
+
+/* Text over image */
+.hero-text {
+    position: relative;
+    color: white;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 20px;
+}
+
+/* Remove Streamlit extra padding */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Make section text white for dark areas */
+h2, p, label {
+    color: white;
+}
